@@ -9,6 +9,7 @@ async function bootstrap() {
     'http://localhost:5173',
     'http://localhost:4173',
     'http://localhost:5174',
+    'https://gestion-estetica.vercel.app',
     ...(process.env.FRONTEND_URL ? [process.env.FRONTEND_URL] : []),
   ];
   app.enableCors({
